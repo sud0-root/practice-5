@@ -1,1 +1,5 @@
-class App {}
+class App {
+  start() {
+    console.log("App started");
+  }
+}
